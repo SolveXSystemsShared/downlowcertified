@@ -1,0 +1,1284 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Down Low Certified — The compliance standard for South African cannabis</title>
+<meta name="description" content="Down Low Certified is an independent compliance framework for private cannabis clubs in South Africa. Certification confirms that a venue meets a defined, member-protective standard of practice.">
+<link rel="icon" type="image/png" href="logo-leaf.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest: #1F4F32;
+    --forest-2: #173E26;
+    --moss: #6FAE56;
+    --leaf-wash: #ECF4E6;
+    --navy: #0F2A47;
+    --navy-2: #14365A;
+    --orange: #F37A2C;
+    --orange-soft: #FDE7D6;
+    --cream: #FAF7F0;
+    --ivory: #FBFAF5;
+    --paper: #FFFFFF;
+    --text: #14181F;
+    --muted: #5E6671;
+    --rule: #E3E1D8;
+    --container: 1180px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--ivory);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 36px;
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 22px; }
+  }
+
+  ::selection { background: var(--orange); color: #fff; }
+
+  /* ───── Nav ───── */
+  nav.site {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    transition: background 240ms ease, border-color 240ms ease, backdrop-filter 240ms ease;
+    border-bottom: 1px solid transparent;
+  }
+  nav.site.scrolled {
+    background: rgba(251, 250, 245, 0.88);
+    backdrop-filter: saturate(140%) blur(14px);
+    -webkit-backdrop-filter: saturate(140%) blur(14px);
+    border-bottom-color: var(--rule);
+  }
+  nav.site .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 36px;
+    max-width: var(--container);
+    margin: 0 auto;
+    gap: 24px;
+  }
+  nav.site a.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--forest);
+  }
+  nav.site a.brand img {
+    height: 52px;
+    width: auto;
+    display: block;
+  }
+  nav.site a.brand .text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+  nav.site a.brand .text .l1 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--forest);
+  }
+  nav.site a.brand .text .l2 {
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    color: var(--orange);
+    margin-top: 3px;
+  }
+  nav.site ul {
+    list-style: none;
+    display: flex;
+    gap: 36px;
+  }
+  nav.site ul a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    transition: color 160ms ease;
+  }
+  nav.site ul a::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -6px;
+    height: 2px;
+    background: var(--orange);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 220ms ease;
+  }
+  nav.site ul a:hover { color: var(--forest); }
+  nav.site ul a:hover::after { transform: scaleX(1); }
+  nav.site .wordmark {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.22em;
+    color: var(--forest);
+  }
+  @media (max-width: 880px) {
+    nav.site ul, nav.site .wordmark { display: none; }
+  }
+
+  /* ───── Hero ───── */
+  header.hero {
+    position: relative;
+    padding: 64px 0 110px;
+    overflow: hidden;
+  }
+  header.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(60% 50% at 20% 28%, rgba(111, 174, 86, 0.18), transparent 70%),
+      radial-gradient(45% 45% at 88% 80%, rgba(243, 122, 44, 0.10), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  header.hero .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 0;
+  }
+  header.hero .orb-1 {
+    width: 380px; height: 380px;
+    background: var(--leaf-wash);
+    top: -80px; left: -120px;
+  }
+  header.hero .orb-2 {
+    width: 320px; height: 320px;
+    background: var(--orange-soft);
+    bottom: -120px; right: -100px;
+  }
+  header.hero .inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 0.85fr 1fr;
+    gap: 72px;
+    align-items: center;
+    min-height: calc(100vh - 200px);
+  }
+  @media (max-width: 980px) {
+    header.hero .inner {
+      grid-template-columns: 1fr;
+      gap: 56px;
+      min-height: auto;
+    }
+  }
+
+  .hero-mark {
+    position: relative;
+    padding: 36px;
+  }
+  .hero-mark::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(236, 244, 230, 0.4));
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow:
+      0 30px 80px -30px rgba(31, 79, 50, 0.22),
+      inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    z-index: 0;
+  }
+  .hero-mark img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 420px;
+    margin: 0 auto;
+    animation: float 9s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-mark img { animation: none; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--forest);
+    text-transform: uppercase;
+    letter-spacing: 0.32em;
+    margin-bottom: 28px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: var(--orange);
+  }
+  h1.headline {
+    font-size: clamp(40px, 5.6vw, 68px);
+    line-height: 1.04;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--forest);
+    margin-bottom: 28px;
+  }
+  h1.headline .accent {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--orange);
+  }
+  .subhead {
+    font-size: clamp(17px, 1.6vw, 19px);
+    line-height: 1.65;
+    color: var(--text);
+    max-width: 560px;
+    margin-bottom: 40px;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--forest);
+    color: #fff;
+    padding: 16px 28px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: background 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+    box-shadow: 0 12px 28px -12px rgba(31, 79, 50, 0.5);
+    border: none;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    background: var(--forest-2);
+    transform: translateY(-2px);
+    box-shadow: 0 18px 32px -14px rgba(31, 79, 50, 0.6);
+  }
+  .btn-primary .arrow {
+    display: inline-block;
+    transition: transform 200ms ease;
+  }
+  .btn-primary:hover .arrow { transform: translateX(4px); }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--forest);
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 16px 8px;
+    border-bottom: 1.5px solid transparent;
+    transition: border-color 200ms ease;
+  }
+  .btn-ghost:hover { border-bottom-color: var(--orange); }
+  .btn-ghost .arrow {
+    transition: transform 200ms ease;
+    color: var(--orange);
+  }
+  .btn-ghost:hover .arrow { transform: translateX(4px); }
+
+  .hero-tag {
+    margin-top: 56px;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 18px 10px 12px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--rule);
+    border-radius: 100px;
+    font-size: 13px;
+    color: var(--muted);
+    backdrop-filter: blur(8px);
+  }
+  .hero-tag .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--moss);
+    box-shadow: 0 0 0 4px rgba(111, 174, 86, 0.2);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 4px rgba(111, 174, 86, 0.20); }
+    50% { box-shadow: 0 0 0 9px rgba(111, 174, 86, 0.06); }
+  }
+
+  /* ───── Generic section ───── */
+  section { padding: 120px 0; position: relative; }
+  @media (max-width: 768px) { section { padding: 88px 0; } }
+
+  .section-head { margin-bottom: 72px; max-width: 760px; }
+  .section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 0.32em;
+    margin-bottom: 18px;
+  }
+  .section-eyebrow::before {
+    content: "";
+    width: 18px;
+    height: 1.5px;
+    background: var(--orange);
+  }
+  .section-title {
+    font-size: clamp(28px, 3.6vw, 42px);
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--forest);
+    letter-spacing: -0.015em;
+  }
+  .section-title .accent {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--orange);
+  }
+
+  /* ───── Pillars ───── */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .pillar {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 36px 32px;
+    transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .pillar::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--orange);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .pillar:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 50px -28px rgba(31, 79, 50, 0.18);
+    border-color: transparent;
+  }
+  .pillar:hover::before { transform: scaleX(1); }
+  .pillar .icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--leaf-wash);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    color: var(--forest);
+  }
+  .pillar h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 14px;
+    letter-spacing: -0.005em;
+  }
+  .pillar p {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  @media (max-width: 880px) {
+    .pillars { grid-template-columns: 1fr; gap: 18px; }
+  }
+
+  /* ───── Framework grid ───── */
+  .framework {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid var(--rule);
+    border-left: 1px solid var(--rule);
+  }
+  .f-item {
+    padding: 38px 36px;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
+    transition: background 200ms ease;
+    position: relative;
+  }
+  .f-item:hover { background: var(--leaf-wash); }
+  .f-item .num {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--orange);
+    letter-spacing: 0.04em;
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+  .f-item h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 12px;
+    letter-spacing: -0.005em;
+  }
+  .f-item p {
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--text);
+  }
+  @media (max-width: 720px) {
+    .framework { grid-template-columns: 1fr; }
+  }
+
+  /* ───── How it works ───── */
+  .how {
+    background: var(--navy);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  .how::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(40% 60% at 90% 10%, rgba(111, 174, 86, 0.18), transparent 60%),
+      radial-gradient(35% 50% at 5% 90%, rgba(243, 122, 44, 0.18), transparent 60%);
+    pointer-events: none;
+  }
+  .how .inner { position: relative; z-index: 1; }
+  .how .section-title { color: #fff; }
+  .how .section-eyebrow { color: var(--moss); }
+  .how .section-eyebrow::before { background: var(--moss); }
+  .how .section-title .accent { color: var(--orange); }
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    position: relative;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    left: 8%;
+    right: 8%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(111, 174, 86, 0.4), rgba(111, 174, 86, 0.4), transparent);
+    z-index: 0;
+  }
+  .step { position: relative; z-index: 1; }
+  .step .circle {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: var(--navy);
+    border: 1.5px solid rgba(111, 174, 86, 0.5);
+    color: var(--moss);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    font-variant-numeric: tabular-nums;
+    transition: all 280ms ease;
+  }
+  .step:hover .circle {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #fff;
+    transform: scale(1.05);
+  }
+  .step h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 12px;
+  }
+  .step p {
+    font-size: 15px;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.78);
+  }
+  @media (max-width: 880px) {
+    .timeline { grid-template-columns: 1fr; gap: 36px; }
+    .timeline::before { display: none; }
+  }
+
+  /* ───── Certificate carousel ───── */
+  .cert-section .grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+  @media (max-width: 980px) {
+    .cert-section .grid { grid-template-columns: 1fr; gap: 56px; }
+  }
+
+  .cert-stage {
+    position: relative;
+  }
+  .cert-frame {
+    position: relative;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(236, 244, 230, 0.5));
+    border-radius: 14px;
+    box-shadow:
+      0 50px 90px -40px rgba(31, 79, 50, 0.35),
+      0 18px 36px -18px rgba(0, 0, 0, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    overflow: hidden;
+  }
+  .cert-frame .badge {
+    position: absolute;
+    top: 14px; right: 14px;
+    background: var(--orange);
+    color: #fff;
+    padding: 7px 14px;
+    border-radius: 100px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    box-shadow: 0 10px 24px -8px rgba(243, 122, 44, 0.55);
+    z-index: 3;
+  }
+  .cert-track {
+    position: relative;
+    aspect-ratio: 1.41 / 1;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  .cert-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: translateX(24px) scale(0.98);
+    transition: opacity 520ms ease, transform 520ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+  .cert-slide.active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    pointer-events: auto;
+  }
+  .cert-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: #fff;
+  }
+
+  .cert-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 24px;
+    gap: 20px;
+  }
+  .cert-btn {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 1.5px solid var(--rule);
+    background: var(--paper);
+    color: var(--forest);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 200ms ease, color 200ms ease, background 200ms ease, transform 200ms ease;
+  }
+  .cert-btn:hover {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+  .cert-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .cert-dots {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    justify-content: center;
+  }
+  .cert-dot {
+    width: 32px;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--rule);
+    border: none;
+    cursor: pointer;
+    transition: background 220ms ease, width 220ms ease;
+    padding: 0;
+  }
+  .cert-dot.active {
+    background: var(--orange);
+    width: 48px;
+  }
+  .cert-counter {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    min-width: 60px;
+    text-align: right;
+  }
+
+  .cert-text h2 {
+    font-size: clamp(28px, 3.4vw, 38px);
+    font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 24px;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+  .cert-text h2 .accent {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--orange);
+  }
+  .cert-text p {
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: var(--text);
+    margin-bottom: 28px;
+    max-width: 480px;
+  }
+  .cert-meta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 20px;
+    margin: 32px 0 36px;
+    max-width: 460px;
+  }
+  .cert-meta .item {
+    padding-left: 14px;
+    border-left: 2px solid var(--orange);
+    transition: border-color 280ms ease, transform 280ms ease;
+  }
+  .cert-meta .label {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .cert-meta .val {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--forest);
+    line-height: 1.4;
+  }
+  .meta-fade {
+    animation: metaFade 520ms ease both;
+  }
+  @keyframes metaFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ───── Audience ───── */
+  .audience-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .a-card {
+    padding: 48px 40px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 260ms ease;
+  }
+  .a-card:hover { transform: translateY(-4px); }
+  .a-card.operators {
+    background: linear-gradient(165deg, var(--forest) 0%, var(--forest-2) 100%);
+    color: #fff;
+  }
+  .a-card.operators::after {
+    content: "";
+    position: absolute;
+    bottom: -60px; right: -60px;
+    width: 220px; height: 220px;
+    background: radial-gradient(circle, rgba(243, 122, 44, 0.22), transparent 70%);
+    pointer-events: none;
+  }
+  .a-card.members {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+  }
+  .a-card .kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .a-card.operators .kicker { color: var(--orange); }
+  .a-card.members .kicker { color: var(--moss); }
+  .a-card h3 {
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .a-card.operators h3 { color: #fff; }
+  .a-card.members h3 { color: var(--forest); }
+  .a-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+  .a-card.operators p { color: rgba(255, 255, 255, 0.82); }
+  .a-card.members p { color: var(--text); }
+  .a-card .link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid;
+    transition: gap 200ms ease;
+  }
+  .a-card .link:hover { gap: 14px; }
+  .a-card.operators .link { color: #fff; border-color: var(--orange); }
+  .a-card.members .link { color: var(--forest); border-color: var(--orange); }
+  @media (max-width: 820px) {
+    .audience-grid { grid-template-columns: 1fr; gap: 20px; }
+    .a-card { padding: 40px 32px; }
+  }
+
+  /* ───── Footer ───── */
+  footer {
+    padding: 64px 0 44px;
+    background: var(--forest-2);
+    color: rgba(255, 255, 255, 0.78);
+  }
+  footer .row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 56px;
+  }
+  footer .brand .f-mark {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  footer .brand .f-mark-letters {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #fff;
+    line-height: 1;
+  }
+  footer .brand .f-mark-letters .c {
+    color: var(--moss);
+    text-transform: lowercase;
+  }
+  footer .brand .f-mark-cert {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--orange);
+    letter-spacing: 0.04em;
+  }
+  footer .brand p {
+    font-size: 14px;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.62);
+    max-width: 320px;
+  }
+  footer h4 {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--orange);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  footer ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  footer ul a {
+    color: rgba(255, 255, 255, 0.82);
+    text-decoration: none;
+    font-size: 14.5px;
+    transition: color 160ms ease;
+  }
+  footer ul a:hover { color: var(--orange); }
+  footer .legal {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  footer .legal p {
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.6;
+  }
+  @media (max-width: 820px) {
+    footer .row { grid-template-columns: 1fr 1fr; gap: 36px; }
+    footer .brand { grid-column: span 2; }
+  }
+  @media (max-width: 560px) {
+    footer .row { grid-template-columns: 1fr; }
+    footer .brand { grid-column: span 1; }
+  }
+
+  /* ───── Reveals ───── */
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .rise { animation: rise 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .d1 { animation-delay: 80ms; }
+  .d2 { animation-delay: 200ms; }
+  .d3 { animation-delay: 340ms; }
+  .d4 { animation-delay: 460ms; }
+  .d5 { animation-delay: 600ms; }
+
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 800ms ease, transform 800ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-reveal].in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise, [data-reveal] { animation: none !important; transition: none !important; opacity: 1; transform: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="site" id="nav">
+  <div class="inner">
+    <a class="brand" href="#top" aria-label="Down Low Certified home">
+      <img src="logo-leaf.png" alt="">
+      <span class="text">
+        <span class="l1">Down Low Certified</span>
+        <span class="l2">Compliant · Trusted · Certified</span>
+      </span>
+    </a>
+    <ul>
+      <li><a href="#what">What it is</a></li>
+      <li><a href="#framework">The framework</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#verify">Verify a venue</a></li>
+    </ul>
+    <span class="wordmark" aria-label="DLC">DLC</span>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <span class="orb orb-1" aria-hidden="true"></span>
+  <span class="orb orb-2" aria-hidden="true"></span>
+  <div class="wrap inner">
+    <div class="hero-mark rise">
+      <img src="logo-leaf.png" alt="Down Low Certified — Compliant, Trusted, Certified">
+    </div>
+    <div>
+      <div class="eyebrow rise d1">Down Low Certified · Compliant · Trusted</div>
+      <h1 class="headline rise d2">The compliance standard for <span class="accent">South African cannabis.</span></h1>
+      <p class="subhead rise d3">Down Low Certified is an independent compliance framework for private cannabis clubs. Certification confirms that a venue operates under the Down Low Certified Constitution and meets the standard of practice required of a compliant, member-protective cannabis operation.</p>
+      <div class="hero-actions rise d4">
+        <a href="#framework" class="btn-primary">Read the framework <span class="arrow">→</span></a>
+        <a href="#verify" class="btn-ghost">See certified venues <span class="arrow">→</span></a>
+      </div>
+      <div class="hero-tag rise d5">
+        <span class="dot"></span>
+        <span>Independent · auditable · governed by the constitution and laws of South Africa</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="what">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">What it is</div>
+      <h2 class="section-title">A standard, a protection, and a <span class="accent">credential.</span></h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar" data-reveal>
+        <div class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 9.3 8 10 4.6-.7 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h3>An independent standard</h3>
+        <p>DLCc is a framework, not a regulator. It defines what a compliant private cannabis club looks like in South Africa and certifies venues that meet that definition.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <div class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 22V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v18"/><path d="M3 14h14"/><path d="M21 14v8H3v-8"/></svg>
+        </div>
+        <h3>A member protection mechanism</h3>
+        <p>Certification exists to protect members of cannabis clubs from operators who run informally, unsafely, or non-compliantly. The seal tells a member the venue has been independently assessed.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <div class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"/><path d="m9 14 2 2 4-4"/></svg>
+        </div>
+        <h3>A commercial credential</h3>
+        <p>A DLCc certificate gives landlords, banks, insurers, and commercial partners a single document to assess venue compliance against, in a sector where consistent standards are otherwise absent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="framework">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">The framework</div>
+      <h2 class="section-title">Seven pillars of <span class="accent">certification.</span></h2>
+    </div>
+    <div class="framework" data-reveal>
+      <div class="f-item">
+        <span class="num">01 — Access</span>
+        <h3>Membership controls</h3>
+        <p>Verified, member-only access. No walk-ins, no informal admission, no transactional access by non-members.</p>
+      </div>
+      <div class="f-item">
+        <span class="num">02 — Exchange</span>
+        <h3>Credit-based exchange</h3>
+        <p>All value movement runs through a structured, auditable credit system. No cash-and-carry trading.</p>
+      </div>
+      <div class="f-item">
+        <span class="num">03 — Privacy</span>
+        <h3>Member privacy</h3>
+        <p>Member identity, transaction, and attendance data is protected and never broadcast or exposed.</p>
+      </div>
+      <div class="f-item">
+        <span class="num">04 — Process</span>
+        <h3>Documented operations</h3>
+        <p>Every operational process runs against an approved Standard Operating Procedure. No reliance on individual memory or discretion.</p>
+      </div>
+      <div class="f-item">
+        <span class="num">05 — Premises</span>
+        <h3>Premises standards</h3>
+        <p>The venue is calm, controlled, professional, and physically appropriate for a private members' environment.</p>
+      </div>
+      <div class="f-item">
+        <span class="num">06 — Conduct</span>
+        <h3>Staff conduct</h3>
+        <p>Staff operate to a defined code of conduct. Rules are enforced consistently and without emotional discretion.</p>
+      </div>
+      <div class="f-item" style="grid-column: span 2;">
+        <span class="num">07 — Remediation</span>
+        <h3>Breach handling</h3>
+        <p>Every operational breach is classified, documented, investigated, and remediated through a defined process — with outcomes recorded and reviewed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap inner">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">How certification works</div>
+      <h2 class="section-title">Four steps, from application to <span class="accent">ongoing review.</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="step" data-reveal>
+        <div class="circle">01</div>
+        <h3>Application</h3>
+        <p>A venue submits an application detailing its membership model, premises, and operational structure.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="circle">02</div>
+        <h3>Inspection</h3>
+        <p>A DLCc commissioner conducts an independent on-site inspection against the Down Low Certified Compliance Guidelines.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="circle">03</div>
+        <h3>Certification</h3>
+        <p>A venue that passes inspection is issued a Down Low Certified certificate referencing the current Constitution and Guidelines.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="circle">04</div>
+        <h3>Ongoing review</h3>
+        <p>Certification is reviewed periodically. Compliance is a continuing condition, not a one-time grant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cert-section" id="verify">
+  <div class="wrap">
+    <div class="grid">
+      <div class="cert-stage" data-reveal>
+        <div class="cert-frame">
+          <span class="badge" id="certBadge">Live · Cert 1</span>
+          <div class="cert-track" id="certTrack">
+            <div class="cert-slide active" data-cert="midrand">
+              <img src="cert-midrand.png" alt="Down Low Certified certificate — Down Low Cannabis, DLC Midrand, inspected 26 January 2026" loading="lazy">
+            </div>
+            <div class="cert-slide" data-cert="ec247">
+              <img src="cert-ec247.png" alt="Down Low Certified certificate — Elevations Cannabis 24/7, inspected 28 May 2026" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <div class="cert-controls">
+          <button class="cert-btn" id="prevBtn" aria-label="Previous certificate">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="cert-dots" role="tablist" aria-label="Certificate selection">
+            <button class="cert-dot active" data-index="0" aria-label="View Down Low Cannabis certificate"></button>
+            <button class="cert-dot" data-index="1" aria-label="View Elevations Cannabis 24/7 certificate"></button>
+          </div>
+          <button class="cert-btn" id="nextBtn" aria-label="Next certificate">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="cert-text" data-reveal>
+        <div class="section-eyebrow">The register</div>
+        <h2>Every certificate is <span class="accent">auditable.</span></h2>
+        <p>Each Down Low Certified certificate references the specific venue, the inspecting commissioner, the date of inspection, and the version of the Constitution and Compliance Guidelines against which the venue was assessed. Every cert carries a QR code that resolves to its public register entry.</p>
+        <div class="cert-meta" id="certMeta">
+          <div class="item">
+            <div class="label">Venue</div>
+            <div class="val" data-field="venue">Down Low Cannabis</div>
+          </div>
+          <div class="item">
+            <div class="label">Operator</div>
+            <div class="val" data-field="operator">Down Low Canna (Pty) Ltd</div>
+          </div>
+          <div class="item">
+            <div class="label">Inspected</div>
+            <div class="val" data-field="inspected">26 January 2026<br>David Roberts</div>
+          </div>
+          <div class="item">
+            <div class="label">Reference</div>
+            <div class="val" data-field="reference">DLCANNA-MID<br>B12, 1 Scale End</div>
+          </div>
+        </div>
+        <a href="mailto:info@downlowcertified.com?subject=Verify%20a%20certificate" class="btn-primary">Verify a certificate <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="audience">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <div class="section-eyebrow">Who DLCc is for</div>
+      <h2 class="section-title">Operators raising the bar, members who <span class="accent">deserve assurance.</span></h2>
+    </div>
+    <div class="audience-grid">
+      <div class="a-card operators" data-reveal>
+        <div class="kicker">For operators</div>
+        <h3>Make your standard visible.</h3>
+        <p>If you run a private cannabis club in South Africa and you operate to a serious standard, certification is the mechanism by which that standard becomes visible to members, partners, and authorities. Apply for inspection.</p>
+        <a href="mailto:info@downlowcertified.com?subject=Application" class="link">Apply for certification <span>→</span></a>
+      </div>
+      <div class="a-card members" data-reveal>
+        <div class="kicker">For members</div>
+        <h3>Look for the seal.</h3>
+        <p>If you see the Down Low Certified seal at a venue, it means the venue has been independently inspected and meets the DLCc standard. The seal is your assurance that the venue operates compliantly and protects its members.</p>
+        <a href="mailto:info@downlowcertified.com?subject=Verify%20a%20venue" class="link">Verify a venue <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">
+        <div class="f-mark">
+          <span class="f-mark-letters">DL<span class="c">Cc</span></span>
+          <span class="f-mark-cert">Compliant · Trusted · Certified</span>
+        </div>
+        <p>An independent compliance framework administered under Down Low Canna (Pty) Ltd. Powered digitally by SolveX Systems.</p>
+      </div>
+      <div>
+        <h4>Framework</h4>
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#framework">Seven pillars</a></li>
+          <li><a href="#how">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Act</h4>
+        <ul>
+          <li><a href="mailto:info@downlowcertified.com?subject=Application">Apply for certification</a></li>
+          <li><a href="mailto:info@downlowcertified.com?subject=Verify%20a%20venue">Verify a venue</a></li>
+          <li><a href="mailto:info@downlowcertified.com">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach</h4>
+        <ul>
+          <li><a href="mailto:info@downlowcertified.com">info@downlowcertified.com</a></li>
+          <li><a href="#top">downlowcertified.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Down Low Certified · Legal cannabis compliance excellence · Governed by the constitution and laws of South Africa.</p>
+      <p>© 2026 Down Low Canna (Pty) Ltd. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var nav = document.getElementById('nav');
+    function onScroll() {
+      if (window.scrollY > 40) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('in'); });
+    }
+
+    // ───── Carousel ─────
+    var certs = [
+      {
+        index: 1,
+        venue: 'Down Low Cannabis',
+        operator: 'Down Low Canna (Pty) Ltd',
+        inspected: '26 January 2026<br>David Roberts',
+        reference: 'DLCANNA-MID<br>B12, 1 Scale End'
+      },
+      {
+        index: 2,
+        venue: 'Elevations Cannabis 24/7',
+        operator: 'Elevations 247 (Pty) Ltd',
+        inspected: '28 May 2026<br>David Roberts',
+        reference: 'EC247-STE<br>Stellenbosch'
+      }
+    ];
+
+    var slides = document.querySelectorAll('.cert-slide');
+    var dots = document.querySelectorAll('.cert-dot');
+    var prev = document.getElementById('prevBtn');
+    var next = document.getElementById('nextBtn');
+    var meta = document.getElementById('certMeta');
+    var badge = document.getElementById('certBadge');
+    var current = 0;
+
+    function setCert(i) {
+      if (i < 0) i = certs.length - 1;
+      if (i >= certs.length) i = 0;
+      current = i;
+      slides.forEach(function (s, idx) { s.classList.toggle('active', idx === i); });
+      dots.forEach(function (d, idx) { d.classList.toggle('active', idx === i); });
+      badge.textContent = 'Live · Cert ' + certs[i].index;
+      // update meta with fade
+      meta.classList.remove('meta-fade');
+      void meta.offsetWidth;
+      meta.querySelector('[data-field="venue"]').innerHTML = certs[i].venue;
+      meta.querySelector('[data-field="operator"]').innerHTML = certs[i].operator;
+      meta.querySelector('[data-field="inspected"]').innerHTML = certs[i].inspected;
+      meta.querySelector('[data-field="reference"]').innerHTML = certs[i].reference;
+      meta.classList.add('meta-fade');
+    }
+
+    prev.addEventListener('click', function () { setCert(current - 1); });
+    next.addEventListener('click', function () { setCert(current + 1); });
+    dots.forEach(function (d, idx) {
+      d.addEventListener('click', function () { setCert(idx); });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (!document.getElementById('verify')) return;
+      var rect = document.getElementById('verify').getBoundingClientRect();
+      var inView = rect.top < window.innerHeight && rect.bottom > 0;
+      if (!inView) return;
+      if (e.key === 'ArrowLeft') setCert(current - 1);
+      if (e.key === 'ArrowRight') setCert(current + 1);
+    });
+  })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local dev / preview config
+.claude/
+
+# Internal context (Constitution + Compliance Guidelines working copies)
+context/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Misc
+*.log
