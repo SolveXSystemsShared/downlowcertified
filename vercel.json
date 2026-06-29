@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "downlowcertified.com"
+        }
+      ],
+      "destination": "https://www.downlowcertified.com/:path*",
+      "permanent": true
+    }
+  ]
+}
